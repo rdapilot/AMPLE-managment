@@ -5,7 +5,7 @@ import { getCartCount, onCartChange } from './cart';
 type NavLink = { href: string; label: string };
 
 // ----- Constants -----
-const LOGO_SRC = '/ample-logo.png';
+const LOGO_SRC = `${import.meta.env.BASE_URL}ample-logo.png`;
 
 export const NAV_LINKS: NavLink[] = [
   { href: 'index.html', label: 'Home' },

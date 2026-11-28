@@ -3,6 +3,7 @@ import { resolve } from 'node:path';
 
 export default defineConfig({
   root: '.',
+  base: '/AMPLE-managment/',
   build: {
     outDir: 'dist',
     emptyOutDir: true,
