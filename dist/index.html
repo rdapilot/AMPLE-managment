@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function () {
+        try {
+          var stored = localStorage.getItem('theme');
+          var theme =
+            stored === 'light' || stored === 'dark'
+              ? stored
+              : window.matchMedia('(prefers-color-scheme: light)').matches
+                ? 'light'
+                : 'dark';
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      })();
+    </script>
+    <link rel="icon" type="image/png" href="/ample-logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AMPLE Management and Professional Services Ventures Limited</title>
+    <script type="module" crossorigin src="/assets/main-CSC0a-p0.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/navbar-wpS7tLq0.js">
+    <link rel="stylesheet" crossorigin href="/assets/navbar-Ctb4LRtb.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
