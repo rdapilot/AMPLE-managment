@@ -108,7 +108,21 @@ function buildPageHeader(): HTMLElement {
   p.textContent =
     'Comprehensive transformer repair, rewinding, and testing services for industrial and utility clients across Uganda and East Africa.';
 
-  container.append(badge, h1, p);
+  const labCta = document.createElement('div');
+  labCta.className = 'reveal reveal-delay-3';
+  labCta.style.marginTop = '1.5rem';
+
+  const labLink = document.createElement('a');
+  labLink.className = 'btn';
+  labLink.href = 'visuals.html';
+  labLink.style.background = 'var(--accent-dim)';
+  labLink.style.borderColor = 'var(--accent)';
+  labLink.style.color = 'var(--text)';
+  labLink.innerHTML =
+    'Inspect in 3D: Transformer Visuals Laboratory <span class="btn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span>';
+
+  labCta.appendChild(labLink);
+  container.append(badge, h1, p, labCta);
   header.append(container);
 
   return header;

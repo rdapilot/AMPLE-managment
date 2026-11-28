@@ -32,14 +32,25 @@ function buildHero(): HTMLElement {
   const cta = document.createElement('div');
   cta.className = 'reveal reveal-delay-3';
   cta.style.marginTop = '2rem';
+  cta.style.display = 'flex';
+  cta.style.gap = '1rem';
+  cta.style.flexWrap = 'wrap';
 
-  const btn = document.createElement('button');
+  const btn = document.createElement('a');
   btn.className = 'btn';
-  btn.type = 'button';
+  btn.href = 'services.html';
   btn.innerHTML =
     'Explore services <span class="btn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>';
 
-  cta.appendChild(btn);
+  const visualsBtn = document.createElement('a');
+  visualsBtn.className = 'btn';
+  visualsBtn.href = 'visuals.html';
+  visualsBtn.style.background = 'rgba(255, 255, 255, 0.06)';
+  visualsBtn.style.borderColor = 'var(--hairline)';
+  visualsBtn.innerHTML =
+    '3D Transformer Visuals <span class="btn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></span>';
+
+  cta.append(btn, visualsBtn);
 
   const content = document.createElement('div');
   content.className = 'hero-content reveal';

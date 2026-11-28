@@ -10,6 +10,7 @@ const LOGO_SRC = `${import.meta.env.BASE_URL}ample-logo.png`;
 export const NAV_LINKS: NavLink[] = [
   { href: 'index.html', label: 'Home' },
   { href: 'services.html', label: 'Services' },
+  { href: 'visuals.html', label: 'Visuals' },
   { href: 'about.html', label: 'About' },
 ];
 
