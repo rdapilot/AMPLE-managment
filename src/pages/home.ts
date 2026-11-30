@@ -33,9 +33,9 @@ function buildHero(): HTMLElement {
   cta.className = 'reveal reveal-delay-3';
   cta.style.marginTop = '2rem';
 
-  const btn = document.createElement('button');
+  const btn = document.createElement('a');
   btn.className = 'btn';
-  btn.type = 'button';
+  btn.href = 'services.html';
   btn.innerHTML =
     'Explore services <span class="btn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></span>';
 

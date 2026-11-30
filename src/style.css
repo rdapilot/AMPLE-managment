@@ -138,14 +138,13 @@ img {
   background: var(--nav-bg);
   backdrop-filter: blur(28px);
   -webkit-backdrop-filter: blur(28px);
-  border: 1px solid var(--hairline);
   box-shadow: var(--nav-shadow);
   border-radius: 4rem;
   padding: 0.75rem 1.75rem;
   display: flex;
   align-items: center;
   gap: 1.5rem;
-  transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease), border-color var(--dur-fast) var(--ease);
+  transition: transform var(--dur) var(--ease), box-shadow var(--dur) var(--ease);
   will-change: transform;
 }
 
@@ -289,15 +288,15 @@ img {
   display: block;
 }
 
-.nav-theme .icon-moon {
+.nav-theme .icon-bulb-on {
   display: none;
 }
 
-[data-theme="light"] .nav-theme .icon-sun {
+[data-theme="light"] .nav-theme .icon-bulb-off {
   display: none;
 }
 
-[data-theme="light"] .nav-theme .icon-moon {
+[data-theme="light"] .nav-theme .icon-bulb-on {
   display: block;
 }
 
